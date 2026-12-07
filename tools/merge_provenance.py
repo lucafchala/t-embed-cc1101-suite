@@ -56,6 +56,7 @@ SOURCES = [
     },
     {"path": "tools/provenance_sources/provenance_nfc.csv", "field_map": None, "path_prefix_renames": None},
     {"path": "tools/provenance_sources/provenance_badusb.csv", "field_map": None, "path_prefix_renames": None},
+    {"path": "tools/provenance_sources/provenance_ir_irdb.csv", "field_map": None, "path_prefix_renames": None},
 ]
 
 OUT = os.path.join(REPO_ROOT, "PROVENANCE.csv")

@@ -68,6 +68,7 @@ VENDOR_SOURCES = {
     "AmiiboDB": ("AmiiboDB/Amiibo", "https://github.com/AmiiboDB/Amiibo", "Ver repositório"),
     "UberGuidoZ_Amiibo_Tools": ("UberGuidoZ/Flipper", "https://github.com/UberGuidoZ/Flipper", "Ver repositório"),
     "Tonies_NFC": ("nortakales/flipper-zero-tonies", "https://github.com/nortakales/flipper-zero-tonies", "Ver repositório"),
+    "Flipper-IRDB": ("Lucaslhm/Flipper-IRDB", "https://github.com/Lucaslhm/Flipper-IRDB", "CC0-1.0"),
     "UberGuidoZ_BadUSB": ("UberGuidoZ/Flipper", "https://github.com/UberGuidoZ/Flipper", "Ver repositório"),
     "BadUsb-Library": ("Starvinci/BadUsb-Library", "https://github.com/Starvinci/BadUsb-Library", "Ver repositório"),
     "I-Am-Jakoby_BadUSB": ("I-Am-Jakoby/Flipper-Zero-BadUSB", "https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB", "Ver repositório"),

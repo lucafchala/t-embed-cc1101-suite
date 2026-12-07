@@ -22,12 +22,12 @@ com o Bruce já instalado (via Launcher).
 
 | Subpasta | Arquivos | Conteúdo |
 |---|---|---|
-| [`ir/`](#ir) | 16.883 | Banco IR completo (oficial + extras), por categoria/marca/modelo |
+| [`ir/`](#ir) | 16.987 | Banco IR completo (oficial + extras), por categoria/marca/modelo |
 | [`rf/`](#rf) | 15.889 | Banco Sub-GHz completo (oficial + extras), por categoria/marca/modelo |
 | [`universal_ir/`](#universal_ir) | 7 | Dado complementar do recurso "Universal Remote" do Bruce (ainda não implementado) |
 | [`badusb_ducky_scripts/`](#badusb_ducky_scripts) | 3 | Payloads Ducky Script oficiais |
 | [`badusb_extra_payloads/`](#badusb_extra_payloads) | 3.317 | Payloads BadUSB extras |
-| [`nfc/`](#nfc) | 8.007 | Tags NFC/RFID (Amiibo, Tonies, dicionários Mifare, tags de brincadeira, comunidade, Skylanders/LEGO) |
+| [`nfc/`](#nfc) | 8.159 | Tags NFC/RFID (Amiibo, Tonies, dicionários Mifare, tags de brincadeira, comunidade, Skylanders/LEGO) |
 | [`themes/`](#themes) | 410 | Temas de interface |
 | [`wifi_portals/`](#wifi_portals) | 42 | Templates de simulação de captura de credencial (captive portal) |
 | [`interpreter_js_apps/`](#interpreter_js_apps) | 74 | Apps/scripts para o interpretador JS do Bruce |
@@ -92,7 +92,7 @@ existia (rótulo de botão equivalente), 5 mantidos dos dois lados com
 sufixo `_alt` (dado genuinamente diferente), 1 deixado como está por não
 ser um arquivo `.ir` (`Projectors/Minolta/ReadMe.md`).
 
-Total: 16.883 arquivos únicos (após deduplicação — ver
+Total: 16.987 arquivos únicos (após deduplicação — ver
 [Deduplicação](#deduplicação-aplicada)). Só os arquivos `.ir` do
 flipperdevices/IRDB foram trazidos — os `.json`/`.png` de metadado que
 acompanham cada dispositivo são específicos da UI do app oficial do
@@ -204,14 +204,14 @@ conteúdo:
 |---|---|---|
 | `AmiiboDB/` | Dump completo de Amiibo (`.bin`/`.nfc`) | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) |
 | `Bruce-Scripts-Heaven_RFID/` | Tags RFID da comunidade | [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
-| `Tonies_NFC/` | 738 tags Toniebox (Paw Patrol, Pokémon, DC, National Geographic Kids, etc.), organizadas por idioma/coleção | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) |
+| `Tonies_NFC/` | 890 tags Toniebox (Paw Patrol, Pokémon, DC, National Geographic Kids, etc.), organizadas por idioma/coleção | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) |
 | `UberGuidoZ_Fun_Files/` | Tags NFC de brincadeira (RickRoll, links, easter eggs) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `UberGuidoZ_Mifare_Classic_Dict/` | Dicionários de chaves para cartões Mifare Classic | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `UberGuidoZ_Amiibo_Tools/` | Conversores/ferramentas Amiibo (complementar ao AmiiboDB, não duplicado) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `UberGuidoZ_H10301_RFID_Bruteforce/` | Bruteforcer pro formato de cartão de acesso HID H10301 (Wiegand 26-bit) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `Skylanders_LEGO_Toys/` | 784 dumps NFC de figuras Skylanders + 2 scripts geradores de chave criptográfica por UID (Skylanders/Disney Infinity) | [sealldeveloper/FlipperSkylanders](https://github.com/sealldeveloper/FlipperSkylanders), [LNRC/Flipper-Infinity-Skylanders](https://github.com/LNRC/Flipper-Infinity-Skylanders) |
 
-Total: 8.007 arquivos.
+Total: 8.159 arquivos.
 
 > **Aviso — `UberGuidoZ_H10301_RFID_Bruteforce/`**: diferente do resto
 > desta pasta (dumps/replay de tags específicas), este é um bruteforcer
