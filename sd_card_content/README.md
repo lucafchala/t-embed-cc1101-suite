@@ -26,17 +26,17 @@ com o Bruce já instalado (via Launcher).
 | [`rf/`](#rf) | 15.889 | Banco Sub-GHz completo (oficial + extras), por categoria/marca/modelo |
 | [`universal_ir/`](#universal_ir) | 7 | Dado complementar do recurso "Universal Remote" do Bruce (ainda não implementado) |
 | [`badusb_ducky_scripts/`](#badusb_ducky_scripts) | 3 | Payloads Ducky Script oficiais |
-| [`badusb_extra_payloads/`](#badusb_extra_payloads) | 3.317 | Payloads BadUSB extras |
+| [`badusb_extra_payloads/`](#badusb_extra_payloads) | 3.201 | Payloads BadUSB extras |
 | [`nfc/`](#nfc) | 8.159 | Tags NFC/RFID (Amiibo, Tonies, dicionários Mifare, tags de brincadeira, comunidade, Skylanders/LEGO) |
 | [`themes/`](#themes) | 410 | Temas de interface |
-| [`wifi_portals/`](#wifi_portals) | 42 | Templates de simulação de captura de credencial (captive portal) |
-| [`interpreter_js_apps/`](#interpreter_js_apps) | 74 | Apps/scripts para o interpretador JS do Bruce |
+| [`wifi_portals/`](#wifi_portals) | 331 | Templates de simulação de captura de credencial (captive portal) |
+| [`interpreter_js_apps/`](#interpreter_js_apps) | 75 | Apps/scripts para o interpretador JS do Bruce |
 | [`music_rtttl/`](#music_rtttl) | 11.195 | Músicas em formato RTTTL (texto `.txt`) para o player de áudio do Bruce |
 | [`pwnagotchi/`](#pwnagotchi) | 1 | Rostos/nomes de spam pro PwnGrid do modo Pwnagotchi do Bruce |
 | [`reverseshell/`](#reverseshell) | 1 | Doc de uso do Reverse Shell / BruceC2 embutido no Bruce |
 | [`ssid_list/`](#ssid_list) | 2 | Lista de ~15.000 SSIDs pro Enhanced Karma (broadcast de SSID falso) |
 
-Total: **55.834 arquivos**, ~1,1 GB (inclui os arquivos na raiz desta
+Total: **56.264 arquivos**, ~1,1 GB (inclui os arquivos na raiz desta
 pasta — ver [`esp32_serial_navigator.html`](#esp32_serial_navigatorhtml)
 abaixo).
 
@@ -254,7 +254,7 @@ que for digitado nela). Oficiais do Bruce, em duas línguas:
 - `router_login_batcherss/` — 22 templates de tela de login de roteador por marca (TP-LINK, Xiaomi, Asus, Mercusys, Keenetic, Huawei, Tenda, Mikrotik, Netis), em variantes Bruce e Marauder ([Batcherss/evil-portal-html](https://github.com/Batcherss/evil-portal-html))
 - `fake_login_borys/` — 7 templates de login falso de serviços conhecidos (Apple ID, Facebook, Google, T-Mobile, etc.) ([Borys-esp/EvilPortal_DB](https://github.com/Borys-esp/EvilPortal_DB))
 
-Total: 42 arquivos.
+Total: 331 arquivos.
 
 > **Aviso**: estes templates simulam páginas de login de serviços reais.
 > Use apenas em testes de segurança autorizados ou ambientes controlados —
@@ -301,7 +301,7 @@ Scripts/apps para o interpretador JavaScript embutido do Bruce:
 - `koua29_community/` — 7 apps feitos especificamente para o T-Embed CC1101: detector de câmeras de vigilância (Flock Detector), QR de Wi-Fi, Snake, "safari" de SSID, Breakout, TV-B-Gone, launcher de scripts ([koua29](https://github.com/koua29))
 - `xFlipper.js` — menu no estilo Flipper Zero (submenu + diálogo) que usa a API `serial` do interpretador JS pra mandar comandos de navegação (`nav prev`/`nav sel`/`nav next`) pela porta serial da placa; feito como par do [`esp32_serial_navigator.html`](#esp32_serial_navigatorhtml) do lado do PC. Adicionado diretamente pelo mantenedor do repositório, fora do processo de curadoria por hash acima.
 
-Total: 74 arquivos.
+Total: 75 arquivos.
 
 > **⚠️ Aviso sobre `rf_jammer.js`**: diferente do resto do conteúdo desta
 > pasta (que lê, testa ou faz replay de sinais), este script transmite
@@ -322,7 +322,7 @@ Payloads BadUSB **além** do `badusb_ducky_scripts/` oficial:
 | `UberGuidoZ_BadUSB/` | Payloads adicionais (bombs, pranks, recon, exfiltração) não duplicados nas fontes acima | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `magikh0e_BadUSB/` | 2 payloads de "post-exploitation" (coleta de informações do sistema; criação de conta admin oculta + desativação de firewall) | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) |
 
-Total: 3.317 arquivos únicos (após deduplicação e remoção de 3 arquivos
+Total: 3.201 arquivos únicos (após deduplicação e remoção de 3 arquivos
 "prank" de ~15MB cada, que eram hexdumps de imagem sem função real).
 
 > **Compatibilidade com o interpretador BadUSB do Bruce**: nem todo
