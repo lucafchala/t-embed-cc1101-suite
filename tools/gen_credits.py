@@ -80,6 +80,24 @@ VENDOR_SOURCES = {
 }
 
 
+def fonte_normalizada(v):
+    """Parte das entradas de VENDOR_SOURCES esta como (url, licenca, nota), nao
+    (nome, url, licenca). Sem isto, a licenca virava o link e a mesma fonte
+    aparecia em varias linhas. `user-attachments` e anexo de issue do GitHub,
+    nao um repositorio: volta None e a pasta sai como fonte sem URL."""
+    if not v[0].startswith("https://"):
+        return v
+    url, licenca = v[0], v[1]
+    nome = url.removeprefix("https://github.com/")
+    if nome.startswith("user-attachments/"):
+        return None
+    # A mesma fonte pode ter a licenca confirmada em outra entrada; vale a confirmada.
+    conhecidas = [w[2] for w in VENDOR_SOURCES.values() if w[1] == url]
+    if licenca == "Unknown":
+        licenca = conhecidas[0] if conhecidas else "Ver repositório"
+    return (nome, url, licenca)
+
+
 def vendor_of(ovf):
     parts = ovf.split("/")
     if parts and parts[0] == "sd_card_content" and len(parts) > 1:
@@ -101,8 +119,8 @@ def main():
     unknown_counts = defaultdict(lambda: defaultdict(int))
 
     for vendor, func_counts in vendor_counts.items():
-        if vendor in VENDOR_SOURCES:
-            key = VENDOR_SOURCES[vendor]
+        key = fonte_normalizada(VENDOR_SOURCES[vendor]) if vendor in VENDOR_SOURCES else None
+        if key:
             for func, n in func_counts.items():
                 source_counts[key][func] += n
         else:
@@ -122,7 +140,7 @@ def main():
         "reorganizacao (`ir/`, `rf/`, `nfc/`, `badusb_extra_payloads/`). "
         "Para a tabela completa pasta-por-pasta de TODO o repositorio "
         "(incluindo `themes/`, `wifi_portals/`, `interpreter_js_apps/` "
-        "etc.), veja [CONTRIBUTING.md](CONTRIBUTING.md#proveniencia-detalhada-por-pasta) "
+        "etc.), veja [CONTRIBUTING.md](CONTRIBUTING.md#proveniência-detalhada-por-pasta) "
         "-- essa continua sendo a fonte de verdade principal; este arquivo "
         "e um complemento (rollup por fonte+contagem que continua correto "
         "mesmo com badusb/nfc reorganizados por funcao em vez de por "

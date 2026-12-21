@@ -30,7 +30,7 @@ GitHub — não é código original. Veja [Proveniência e licenças](#proveniê
 > respeite a lei local. Não apoio nem incentivo o uso contra terceiros.
 > Veja o [Aviso de uso](#aviso-de-uso).
 
-**~55.834 arquivos, ~1,1 GB** de bancos de dados IR/Sub-GHz/NFC/BadUSB/música,
+**~56.264 arquivos, ~1,1 GB** de bancos de dados IR/Sub-GHz/NFC/BadUSB/música,
 deduplicados por hash de conteúdo e organizados por categoria — veja o
 detalhamento completo em [`sd_card_content/README.md`](sd_card_content/README.md).
 
@@ -113,7 +113,9 @@ lilygo/
 ├── Launcher/                    → guia de instalação do bmorcelli/Launcher (sem binário vendorizado)
 ├── tools/                       → scripts de manutenção do repositório (ex.: verify_pack.sh)
 ├── sd_card_mirror/              → espelho do layout físico do cartão SD (ver [SD_CARD_MIRROR.md](SD_CARD_MIRROR.md))
-├── CONTRIBUTING.md
+├── CONTRIBUTING.md              → como contribuir + proveniência detalhada por pasta
+├── MAINTENANCE.md               → roteiro da manutenção trimestral
+├── PROVENANCE.csv / CREDITS.md  → origem arquivo a arquivo e créditos por fonte (gerados por tools/)
 ├── LICENSE
 ├── README.md / README.en.md
 ```
