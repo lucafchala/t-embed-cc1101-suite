@@ -312,9 +312,12 @@ Total: 75 arquivos.
 
 ## badusb_extra_payloads/
 
-Payloads BadUSB **além** do `badusb_ducky_scripts/` oficial:
+Payloads BadUSB **além** do `badusb_ducky_scripts/` oficial, organizados por
+função → plataforma → prontidão → fonte (ex.:
+`prank/Win/directly_ready/<fonte>/`; o que não deu pra classificar está em
+`_unclassified/<fonte>/`). As fontes:
 
-| Subpasta | Conteúdo | Fonte |
+| Fonte (última pasta do caminho) | Conteúdo | Fonte |
 |---|---|---|
 | `I-Am-Jakoby_BadUSB/` | 24 payloads (prank/visual, reconhecimento, e 2 sinalizados por capturarem credenciais — ver aviso e README da pasta) | [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB) |
 | `BadUsb-Library/` | Biblioteca organizada por técnica (MITRE ATT&CK) | [Starvinci/BadUsb-Library](https://github.com/Starvinci/BadUsb-Library) |
@@ -333,7 +336,8 @@ Total: 3.201 arquivos únicos (após deduplicação e remoção de 3 arquivos
 > funcionam direto (1.187 nativamente + 24 convertidos de `STRINGLN` pra
 > `STRING`+`ENTER`, reformatação pura). Os 300 que não funcionam como
 > estão foram separados em
-> [`Bruce-Scripts-Heaven_BAD/_precisa_edicao_manual/`](badusb_extra_payloads/Bruce-Scripts-Heaven_BAD/_precisa_edicao_manual/README.md)
+> subpastas [`_precisa_edicao_manual/`](badusb_extra_payloads/remote_access/Win/configuration_needed/Bruce-Scripts-Heaven_BAD/_precisa_edicao_manual/README.md)
+> dentro da pasta dessa fonte, em cada categoria,
 > pra não ficarem misturados com os prontos pra uso — nada foi excluído,
 > só reorganizado e documentado (25 precisam de ajuste manual de sintaxe,
 > 275 dependem da `EXTENSION` que o Bruce não implementa). A pasta
