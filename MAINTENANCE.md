@@ -101,3 +101,11 @@ Se alguma contagem não bater, ou você não tiver certeza se algo é seguro
 remover, **não adivinhe**. Comente na issue #1 (issue guarda-chuva de
 manutenção) explicando o que foi encontrado e o que ficou em dúvida, e
 pare por aí. Preservar o conteúdo é sempre a opção mais segura.
+
+## Sincronizar `sd_card_mirror/` com o cartão físico
+
+Procedimento, regras do que nunca entra (credenciais capturadas, PINs,
+capturas pessoais, logs) e histórico de sincronizações em
+[`SD_CARD_MIRROR.md`](SD_CARD_MIRROR.md). Resumo: compare por hash de
+conteúdo, aplique só adições/alterações, nunca remova do mirror, e commite
+logo em seguida.

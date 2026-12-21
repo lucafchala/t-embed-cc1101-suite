@@ -22,21 +22,21 @@ before powering it on with Bruce already installed (via the Launcher).
 
 | Subfolder | Files | Contents |
 |---|---|---|
-| [`ir/`](#ir) | 16,883 | Complete IR database (official + extras), by category/brand/model |
+| [`ir/`](#ir) | 16,987 | Complete IR database (official + extras), by category/brand/model |
 | [`rf/`](#rf) | 15,889 | Complete Sub-GHz database (official + extras), by category/brand/model |
 | [`universal_ir/`](#universal_ir) | 7 | Companion data for Bruce's "Universal Remote" feature (not yet implemented) |
 | [`badusb_ducky_scripts/`](#badusb_ducky_scripts) | 3 | Official Ducky Script payloads |
-| [`badusb_extra_payloads/`](#badusb_extra_payloads) | 3,317 | Extra BadUSB payloads |
-| [`nfc/`](#nfc) | 8,007 | NFC/RFID tags (Amiibo, Tonies, Mifare dictionaries, novelty tags, community, Skylanders/LEGO) |
+| [`badusb_extra_payloads/`](#badusb_extra_payloads) | 3,201 | Extra BadUSB payloads |
+| [`nfc/`](#nfc) | 8,159 | NFC/RFID tags (Amiibo, Tonies, Mifare dictionaries, novelty tags, community, Skylanders/LEGO) |
 | [`themes/`](#themes) | 410 | UI themes |
-| [`wifi_portals/`](#wifi_portals) | 42 | Captive portal (Evil Portal) templates |
-| [`interpreter_js_apps/`](#interpreter_js_apps) | 74 | Apps/scripts for Bruce's JS interpreter |
+| [`wifi_portals/`](#wifi_portals) | 331 | Captive portal (Evil Portal) templates |
+| [`interpreter_js_apps/`](#interpreter_js_apps) | 75 | Apps/scripts for Bruce's JS interpreter |
 | [`music_rtttl/`](#music_rtttl) | 11,195 | RTTTL-format songs (text `.txt`) for Bruce's audio player |
 | [`pwnagotchi/`](#pwnagotchi) | 1 | Spam faces/names for Bruce's Pwnagotchi mode PwnGrid |
 | [`reverseshell/`](#reverseshell) | 1 | Usage doc for Bruce's built-in Reverse Shell / BruceC2 |
 | [`ssid_list/`](#ssid_list) | 2 | ~15,000 SSID list for Enhanced Karma (fake SSID broadcast) |
 
-Total: **55,834 files**, ~1.1 GB (includes the files at this folder's
+Total: **56,264 files**, ~1.1 GB (includes the files at this folder's
 root — see [`esp32_serial_navigator.html`](#esp32_serial_navigatorhtml)
 below).
 
@@ -91,7 +91,7 @@ label, 5 kept on both sides with an `_alt` suffix (genuinely different
 data), 1 left as-is since it isn't a `.ir` file
 (`Projectors/Minolta/ReadMe.md`).
 
-Total: 16,883 unique files (after deduplication). Only the `.ir` files
+Total: 16,987 unique files (after deduplication). Only the `.ir` files
 from flipperdevices/IRDB were brought in — the `.json`/`.png` metadata
 that accompanies each device is specific to the official Flipper app's UI
 and isn't read by Bruce.
@@ -199,14 +199,14 @@ hash:
 |---|---|---|
 | `AmiiboDB/` | Full Amiibo dump (`.bin`/`.nfc`) | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) |
 | `Bruce-Scripts-Heaven_RFID/` | Community RFID tags | [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
-| `Tonies_NFC/` | 738 Toniebox tags (Paw Patrol, Pokémon, DC, National Geographic Kids, etc.), organized by language/collection | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) |
+| `Tonies_NFC/` | 890 Toniebox tags (Paw Patrol, Pokémon, DC, National Geographic Kids, etc.), organized by language/collection | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) |
 | `UberGuidoZ_Fun_Files/` | Novelty NFC tags (RickRoll, links, easter eggs) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `UberGuidoZ_Mifare_Classic_Dict/` | Key dictionaries for Mifare Classic cards | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `UberGuidoZ_Amiibo_Tools/` | Amiibo converters/tools (complements AmiiboDB, not duplicated) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `UberGuidoZ_H10301_RFID_Bruteforce/` | Bruteforcer for the HID H10301 access-card format (26-bit Wiegand) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `Skylanders_LEGO_Toys/` | 784 NFC dumps of Skylanders figures + 2 per-UID cryptographic key generator scripts (Skylanders/Disney Infinity) | [sealldeveloper/FlipperSkylanders](https://github.com/sealldeveloper/FlipperSkylanders), [LNRC/Flipper-Infinity-Skylanders](https://github.com/LNRC/Flipper-Infinity-Skylanders) |
 
-Total: 8,007 files.
+Total: 8,159 files.
 
 > **Warning — `UberGuidoZ_H10301_RFID_Bruteforce/`**: unlike the rest of
 > this folder (dumps/replay of specific tags), this is a **physical
@@ -249,7 +249,7 @@ gets typed into it). Official Bruce templates, in two languages:
 - `router_login_batcherss/` — 22 router-brand login-screen templates (TP-LINK, Xiaomi, Asus, Mercusys, Keenetic, Huawei, Tenda, Mikrotik, Netis), in Bruce and Marauder variants ([Batcherss/evil-portal-html](https://github.com/Batcherss/evil-portal-html))
 - `fake_login_borys/` — 7 fake login templates for well-known services (Apple ID, Facebook, Google, T-Mobile, etc.) ([Borys-esp/EvilPortal_DB](https://github.com/Borys-esp/EvilPortal_DB))
 
-Total: 42 files.
+Total: 331 files.
 
 > **Warning**: these templates simulate login pages of real services. Use
 > only in authorized security testing or controlled environments — never
@@ -296,7 +296,7 @@ Scripts/apps for Bruce's built-in JavaScript interpreter:
 - `koua29_community/` — 7 apps made specifically for the T-Embed CC1101: surveillance-camera detector (Flock Detector), Wi-Fi QR code, Snake, SSID "safari", Breakout, TV-B-Gone, script launcher ([koua29](https://github.com/koua29))
 - `xFlipper.js` — Flipper Zero-style menu (submenu + dialog) that uses the JS interpreter's `serial` API to send navigation commands (`nav prev`/`nav sel`/`nav next`) over the board's serial port; built as the on-device counterpart to the PC-side [`esp32_serial_navigator.html`](#esp32_serial_navigatorhtml). Added directly by the repository maintainer, outside the hash-based curation process above.
 
-Total: 74 files.
+Total: 75 files.
 
 > **⚠️ Warning about `rf_jammer.js`**: unlike the rest of this folder
 > (which reads, probes, or replays signals), this script actively
@@ -318,7 +318,7 @@ BadUSB payloads **beyond** the official `badusb_ducky_scripts/`:
 | `UberGuidoZ_BadUSB/` | Additional payloads (bombs, pranks, recon, exfiltration) not duplicated in the sources above | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `magikh0e_BadUSB/` | 2 "post-exploitation" payloads (system-information gathering; hidden admin account creation + firewall disable) | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) |
 
-Total: 3,317 unique files (after deduplication and removal of 3 "prank"
+Total: 3,201 unique files (after deduplication and removal of 3 "prank"
 files of ~15MB each, which were image hexdumps with no real function).
 
 > **Compatibility with Bruce's BadUSB interpreter**: not every Ducky

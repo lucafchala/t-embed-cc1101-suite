@@ -112,6 +112,7 @@ lilygo/
 │   └── ssid_list/               → lista de SSIDs pro Enhanced Karma
 ├── Launcher/                    → guia de instalação do bmorcelli/Launcher (sem binário vendorizado)
 ├── tools/                       → scripts de manutenção do repositório (ex.: verify_pack.sh)
+├── sd_card_mirror/              → espelho do layout físico do cartão SD (ver [SD_CARD_MIRROR.md](SD_CARD_MIRROR.md))
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md / README.en.md

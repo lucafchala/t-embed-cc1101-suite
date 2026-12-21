@@ -11,6 +11,6 @@ Filter: 2
 RSSI: -90.000000
 DelOldSignals: false
 TXPower: 0
-HoppingThreshold: -90.000000
+HoppingThreshold: nan
 LedAndPowerAmp: true
 FreqOffset: 0

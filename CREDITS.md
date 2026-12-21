@@ -9,8 +9,9 @@ Escopo: cobre so o conteudo que passou pelos scripts de reorganizacao (`ir/`, `r
 | [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) | Ver repositório | 5067 | nfc (2688), badusb (2379) |
 | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) | Ver repositório | 2314 | nfc (1901), badusb (413) |
 | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) | Ver repositório | 1917 | nfc (1917) |
-| [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) | Ver repositório | 712 | nfc (712) |
+| [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) | Ver repositório | 864 | nfc (864) |
 | [Starvinci/BadUsb-Library](https://github.com/Starvinci/BadUsb-Library) | Ver repositório | 314 | badusb (314) |
+| [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) | CC0-1.0 | 105 | ir (105) |
 | [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB) | Ver repositório | 83 | badusb (83) |
 | [0xN0WHERE/BRUCE-FILES](https://github.com/0xN0WHERE/BRUCE-FILES) | Ver repositório | 10 | badusb (10) |
 | [https://github.com/bollgio/BruceIRF](AGPL-3.0) | ESP32 Bruce fork adding UniversalIR/UniversalRF modules; source of this repo's 'Universal*' IR leftover folders | 5 | ir (5) |
@@ -45,4 +46,4 @@ Escopo: cobre so o conteudo que passou pelos scripts de reorganizacao (`ir/`, `r
 | `unconfirmed` | 145 | ir (53), rf (49), music_rtttl (31), interpreter_js_apps (4), wifi_portals (4), themes (3), universal_ir (1) |
 | `Bruce-official-demo` | 2 | nfc (2) |
 
-**Total de arquivos rastreados em PROVENANCE.csv: 10591**
+**Total de arquivos rastreados em PROVENANCE.csv: 10848**

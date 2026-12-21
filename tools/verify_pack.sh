@@ -39,7 +39,7 @@ MANDATORY_FILES=(
   "README.md"
   "README.en.md"
   "esp32_serial_navigator.html"           # ferramenta PC-side WebSerial (raiz)
-  "interpreter_js_apps/xFlipper.js"        # app do interpretador JS (caminho herdado da versão anterior deste script, não re-confirmado por mim)
+  "interpreter_js_apps/Utilities/xFlipper.js"  # app do interpretador JS (par do esp32_serial_navigator.html)
   "pwnagotchi/pwngridspam.txt"             # faces/names do Pwnagotchi ambiente
   "reverseshell/README.md"                 # doc de uso do BruceC2 reverse shell
   "ssid_list/ssid_list.txt"                # lista Karma -- TAMBÉM precisa ir pra raiz do cartão
@@ -63,7 +63,7 @@ FOLDER_NAMES=(
   "reverseshell"
   "ssid_list"
 )
-EXPECTED_COUNTS=(7 3 8007 410 42 74 15893 16883 3317 11195 1 1 2)
+EXPECTED_COUNTS=(7 3 8159 410 331 75 15889 16987 3201 11195 1 1 2)
 
 echo "== Arquivos obrigatorios =="
 for f in "${MANDATORY_FILES[@]}"; do
