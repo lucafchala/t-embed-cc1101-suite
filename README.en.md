@@ -89,6 +89,21 @@ the extra databases.
 > not vendored here, since the Launcher/Bruce web flashers cover the normal
 > flow without needing a local install.
 
+### First time? Start small
+
+The full pack is about 56 thousand files and 1.1 GB: it takes a while to copy,
+and most of it only helps if you own that exact device. To begin, copy just
+these from `sd_card_content/`, keeping the paths, and bring the rest when you
+need it:
+
+| Copy | What for |
+|---|---|
+| `ir/T/TVs/` (only your brand's folder), `ir/A/ACs/`, `ir/P/Projectors/` | TV, air conditioner and projector remotes |
+| `rf/W/Weather_stations/` | Seeing Sub-GHz work with a common signal |
+| `nfc/Access_Control_and_Dictionaries/` | Dictionaries to read your own MIFARE cards |
+| `themes/` | How Bruce looks |
+| `interpreter_js_apps/` | Ready-made apps (games, utilities) |
+
 ## Repository structure
 
 ```
