@@ -36,11 +36,16 @@ Bruce e Flipper precisam de uma cópia cada um no seu caminho fixo. Isso
 
 O mirror é público. Nunca devem ser commitados:
 
-- capturas de credenciais do Evil Portal (`BruceEvilCreds/*_creds.csv`);
+- capturas de credenciais do Evil Portal (`BruceEvilCreds/*_creds.csv` e
+  `wifi/evil_portal/*_creds.csv`);
+- capturas de tráfego Wi-Fi (`BrucePCAP/`);
 - capturas pessoais de RF/NFC (ex.: `BruceRF/saved/`);
 - arquivos de PIN/bloqueio do dispositivo (ex.: `BruceJS/Tools/Lock Device.json`);
 - configurações pessoais de apps (ex.: `apps_data/*/settings.txt`);
 - logs de sessão (ex.: `Bruce/Terminal/*.log`).
+
+O `.gitignore` barra esses caminhos. Em 23/12/2026 saíram oito capturas de teste
+que tinham entrado antes da regra; elas continuam no histórico do git.
 
 Vale o mesmo princípio do [`MAINTENANCE.md`](MAINTENANCE.md): nada
 funcional é removido do repositório. Se um arquivo sumiu do cartão mas está

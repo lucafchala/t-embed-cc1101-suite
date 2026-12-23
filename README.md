@@ -91,6 +91,20 @@ bancos de dados extras.
 > não é vendorizado aqui, já que os web flashers do Launcher/Bruce cobrem o
 > fluxo normal sem precisar de instalação local.
 
+### Primeira vez? Comece pequeno
+
+O pacote inteiro tem uns 56 mil arquivos e 1,1 GB: demora para copiar, e
+quase tudo só serve se você tiver aquele aparelho. Para começar, copie só isto
+de `sd_card_content/`, mantendo os caminhos, e traga o resto quando precisar:
+
+| Copie | Para quê |
+|---|---|
+| `ir/T/TVs/` (só a pasta da sua marca), `ir/A/ACs/`, `ir/P/Projectors/` | Controles de TV, ar-condicionado e projetor |
+| `rf/W/Weather_stations/` | Ver o Sub-GHz funcionando com um sinal comum |
+| `nfc/Access_Control_and_Dictionaries/` | Dicionários para ler os seus próprios cartões MIFARE |
+| `themes/` | Aparência do Bruce |
+| `interpreter_js_apps/` | Apps prontos (jogos, utilitários) |
+
 ## Estrutura do repositório
 
 ```
