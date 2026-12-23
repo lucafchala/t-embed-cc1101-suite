@@ -2,3 +2,12 @@ tree.txt
 output.txt
 __pycache__/
 *.pyc
+
+# Pessoal: nunca entra no mirror público (SD_CARD_MIRROR.md)
+sd_card_mirror/BruceEvilCreds/*_creds.csv
+sd_card_mirror/wifi/evil_portal/*_creds.csv
+sd_card_mirror/BrucePCAP/**/*.pcap
+sd_card_mirror/BruceRF/saved/
+sd_card_mirror/BruceJS/Tools/Lock Device.json
+sd_card_mirror/apps_data/*/settings.txt
+sd_card_mirror/Bruce/Terminal/*.log
