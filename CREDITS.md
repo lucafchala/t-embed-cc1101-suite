@@ -13,8 +13,8 @@ Escopo: cobre so o conteudo que passou pelos scripts de reorganizacao (`ir/`, `r
 | [Starvinci/BadUsb-Library](https://github.com/Starvinci/BadUsb-Library) | Ver repositório | 314 | badusb (314) |
 | [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) | CC0-1.0 | 106 | ir (106) |
 | [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB) | Ver repositório | 83 | badusb (83) |
+| [bollgio/BruceIRF](https://github.com/bollgio/BruceIRF) | AGPL-3.0 | 29 | ir (29) |
 | [0xN0WHERE/BRUCE-FILES](https://github.com/0xN0WHERE/BRUCE-FILES) | Ver repositório | 10 | badusb (10) |
-| [bollgio/BruceIRF](https://github.com/bollgio/BruceIRF) | AGPL-3.0 | 5 | ir (5) |
 | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) | Ver repositório | 2 | badusb (2) |
 | [danielweidman/pixmob-ir-reverse-engineering](https://github.com/danielweidman/pixmob-ir-reverse-engineering) | Ver repositório | 1 | ir (1) |
 | [sealldeveloper/FlipperSkylanders](https://github.com/sealldeveloper/FlipperSkylanders) | Ver repositório | 1 | nfc (1) |
@@ -34,8 +34,8 @@ Escopo: cobre so o conteudo que passou pelos scripts de reorganizacao (`ir/`, `r
 
 | Pasta original | Arquivos | Funções |
 |---|---|---|
-| `unconfirmed` | 145 | ir (53), rf (49), music_rtttl (31), interpreter_js_apps (4), wifi_portals (4), themes (3), universal_ir (1) |
+| `unconfirmed` | 142 | ir (53), rf (46), music_rtttl (31), interpreter_js_apps (4), wifi_portals (4), themes (3), universal_ir (1) |
 | `Bruce-official-demo` | 2 | nfc (2) |
 | `LED` | 1 | rf (1) |
 
-**Total de arquivos rastreados em PROVENANCE.csv: 10848**
+**Total de arquivos rastreados em PROVENANCE.csv: 10869**
