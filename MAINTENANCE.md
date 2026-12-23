@@ -49,6 +49,11 @@ arquivos), a ordem correta é:
    `tools/migrations/2026-09-merge-ir-rf/provenance_ir_rf_merge.csv`, e
    os logs de dedup). Depois de rodar, confira que a saída bate: 0 linhas
    órfãs (todo `new_path` listado existe de fato na árvore).
+   **Cuidado:** as pastas de `ir/` e `rf/` já mudaram de lugar depois
+   daquele CSV (nível por letra, e as mudanças em
+   `tools/migrations/2026-12-ir-rf-navigation/moves.tsv`), e essas mudanças
+   estão só no `PROVENANCE.csv`. Rodar o script hoje traz os caminhos antigos
+   de volta: confira o `git diff` antes de commitar.
 6. `gen_credits.py` -- regenera `CREDITS.md` a partir do `PROVENANCE.csv`.
    Nunca edite `CREDITS.md` à mão. A agregação é por tupla real
    `(name, url, license)`, não por nome de pasta de vendor -- várias
