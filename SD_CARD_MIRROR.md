@@ -40,7 +40,8 @@ O mirror é público. Nunca devem ser commitados:
   `wifi/evil_portal/*_creds.csv`);
 - capturas de tráfego Wi-Fi (`BrucePCAP/`);
 - senhas e chaves no `bruce.conf`: antes de commitar, esvazie `wifi` e
-  `wdgwarsApiKey` e volte `wifiAp.pwd` ao padrão (o Bruce grava as redes ali);
+  `wdgwarsApiKey` e volte `wifiAp.pwd` ao padrão. No `config.conf` do
+  Launcher, deixe `wifi` como `[]`. Os dois gravam as redes usadas;
 - capturas pessoais de RF/NFC (ex.: `BruceRF/saved/`);
 - arquivos de PIN/bloqueio do dispositivo (ex.: `BruceJS/Tools/Lock Device.json`);
 - configurações pessoais de apps (ex.: `apps_data/*/settings.txt`);
