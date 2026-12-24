@@ -36,24 +36,24 @@ abaixo) e inclua o link do repositório de origem na descrição do PR.
 | `sd_card_content/rf/` (parte) | [Robbbbbbbbb/tesla-chargeport](https://github.com/Robbbbbbbbb/tesla-chargeport) | Ver repositório |
 | `sd_card_content/rf/` (parte) | [DRA6N/SubGhz_Cust_Serv](https://github.com/DRA6N/SubGhz_Cust_Serv) | Ver repositório |
 | `sd_card_content/ir/` (parte) | [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) | Ver repositório |
-| `sd_card_content/nfc/AmiiboDB/` | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) | Ver repositório |
+| `sd_card_content/nfc/Amiibo/` | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) | Ver repositório |
 | `sd_card_content/badusb_extra_payloads/` (parte) | [I-Am-Jakoby/Flipper-Zero-BadUSB](https://github.com/I-Am-Jakoby/Flipper-Zero-BadUSB) | Ver repositório |
 | `sd_card_content/badusb_extra_payloads/` (parte) | [Starvinci/BadUsb-Library](https://github.com/Starvinci/BadUsb-Library) | Ver repositório |
-| `sd_card_content/badusb_extra_payloads/UberGuidoZ_BadUSB/`, `sd_card_content/nfc/UberGuidoZ_*` | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) | Ver repositório |
-| `sd_card_content/nfc/Tonies_NFC/` | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) | Ver repositório |
+| `sd_card_content/badusb_extra_payloads/UberGuidoZ_BadUSB/`, `sd_card_content/nfc/` (parte) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) | Ver repositório |
+| `sd_card_content/nfc/Tonies/` | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) | Ver repositório |
 | `sd_card_content/rf/` (parte) | [niltefa/Flipper-CrowdLED-Wristbands](https://github.com/niltefa/Flipper-CrowdLED-Wristbands) | MIT |
 | `sd_card_content/music_rtttl/` | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) (Music_Player) | GPL-3.0 |
-| `sd_card_content/ir/<Categoria>/flipperdevices_IRDB/` | [flipperdevices/IRDB](https://github.com/flipperdevices/IRDB) | MIT |
-| `sd_card_content/ir/_sasiplavnik_extra/` | [sasiplavnik/Flipper-IRDB](https://github.com/sasiplavnik/Flipper-IRDB) | Ver repositório |
-| `sd_card_content/ir/universal_remotes_@sark/`, `IrBegone_@sark/`, `irtobefree_@sark/` (nomes originais: `universal_remotes @sark/`, `IrBegone @sark/`, `irtobefree @sark/`) | Colaborador "sark" — fonte original não identificada (nomes de pasta só padronizados nesta curadoria) | Desconhecida — confirme antes de redistribuir |
+| `sd_card_content/ir/` (parte) | [flipperdevices/IRDB](https://github.com/flipperdevices/IRDB) | MIT |
+| `sd_card_content/ir/` (parte) | [sasiplavnik/Flipper-IRDB](https://github.com/sasiplavnik/Flipper-IRDB) | Ver repositório |
+| `sd_card_content/ir/<Letra>/<Categoria>/sark_*/` (nomes originais: `universal_remotes @sark/`, `IrBegone @sark/`, `irtobefree @sark/`) | Colaborador "sark" — fonte original não identificada (nomes de pasta só padronizados nesta curadoria) | Desconhecida — confirme antes de redistribuir |
 | `sd_card_content/themes/Bruce-Themes_wendells01/` | [wendells01/Bruce-Themes](https://github.com/wendells01/Bruce-Themes) | Ver repositório |
 | `sd_card_content/themes/Pwnagotchi_theme_pfefferle/` | [pfefferle/bruce-pwnagotchi-theme](https://github.com/pfefferle/bruce-pwnagotchi-theme) | Ver repositório |
 | `sd_card_content/wifi_portals/router_login_batcherss/` | [Batcherss/evil-portal-html](https://github.com/Batcherss/evil-portal-html) | Ver repositório |
 | `sd_card_content/wifi_portals/fake_login_borys/` | [Borys-esp/EvilPortal_DB](https://github.com/Borys-esp/EvilPortal_DB) | Ver repositório |
 | `sd_card_content/interpreter_js_apps/RF/ProtoPirate.js` | [Senape3000/ProtoPirate-Bruce](https://github.com/Senape3000/ProtoPirate-Bruce) | Ver repositório |
-| `sd_card_content/interpreter_js_apps/Tools/App_Store.js`, `tools/rename-catch.js` (raiz do repo — ferramenta de build, não roda no dispositivo), `sd_card_content/interpreter_js_apps/RF/rf_433_replay.js`, `Infrared/ir_brute_force.js`, `RF/rf_brute_nmrf.js`, `RF/rf_jammer.js` | [Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store) | Ver repositório |
+| `sd_card_content/interpreter_js_apps/Tools/App_Store.js`, `tools/rename-catch.js` (raiz do repo — ferramenta de build, não roda no dispositivo), `sd_card_content/interpreter_js_apps/RF/rf_433_replay.js`, `Infrared/ir_brute_force_Jiggyv3.js`, `RF/rf_brute_nmrf.js`, `RF/rf_jammer.js` | [Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store) | Ver repositório |
 | `sd_card_content/interpreter_js_apps/Utilities/browser_OnChainTemplars.js`, `Crypto/cryptocurrencies_OnChainTemplars.js` | [OnChainTemplars/bruce-apps](https://github.com/OnChainTemplars/bruce-apps) | GPL-3.0 |
-| `sd_card_content/ir/_magikh0e_extra/`, `sd_card_content/badusb_extra_payloads/magikh0e_BadUSB/` | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) | Ver repositório |
+| `sd_card_content/ir/M/Miscellaneous/Arizer/magikh0e_Arizerxq2.ir`, `sd_card_content/badusb_extra_payloads/magikh0e_BadUSB/` | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) | Ver repositório |
 | `sd_card_content/themes/Bruce-Themes_community/` | [anonimoKali/Bruce-Themes](https://github.com/anonimoKali/Bruce-Themes) | Ver repositório |
 | `sd_card_content/interpreter_js_apps/BruceScripts_community/` | [badgib/BruceScripts](https://github.com/badgib/BruceScripts) | Ver repositório |
 | `sd_card_content/interpreter_js_apps/Utilities/ha_dashboard.js`, `ha_dashboard.README.md` (antiga pasta `js-apps-bruce/`; os 5 arquivos de governança de repositório GitHub do vendor — CODE_OF_CONDUCT.md/CONTRIBUTING.md/FUNDING.md/RULES.md/.github/copilot-instructions.md — foram removidos por não serem conteúdo funcional do dispositivo) | [michauMiau/js-apps-bruce](https://github.com/michauMiau/js-apps-bruce) (confirmado por hash SHA-256 nesta rodada — ver nota abaixo) | Ver repositório |
@@ -168,7 +168,7 @@ usar.
 > não uma duplicata; não incluído nesta rodada por não ter sido
 > explicitamente pedido, mas é candidato válido para o futuro.
 
-> **Nota**: `ir_brute_force.js`/`rf_brute_nmrf.js` (Jiggyv3) e o restante de
+> **Nota**: `ir_brute_force_Jiggyv3.js`/`rf_brute_nmrf.js` (Jiggyv3) e o restante de
 > `OnChainTemplars/bruce-apps` — inicialmente descartados por serem
 > reimplementações com a mesma função de scripts já incluídos — foram
 > **reincluídos** a pedido, já que não têm problema de segurança, só
@@ -288,7 +288,7 @@ sections linked above — read them before use.
 > two different games, not a duplicate; not included this round since it
 > wasn't explicitly requested, but a valid future candidate.
 
-> **Note**: `ir_brute_force.js`/`rf_brute_nmrf.js` (Jiggyv3) and the rest of
+> **Note**: `ir_brute_force_Jiggyv3.js`/`rf_brute_nmrf.js` (Jiggyv3) and the rest of
 > `OnChainTemplars/bruce-apps` — initially dropped for duplicating the
 > function of scripts already included — were **added back** on request,
 > since they carry no safety concern, only functional overlap.

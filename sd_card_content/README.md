@@ -73,16 +73,16 @@ Fontes agregadas nesta pasta:
 | Banco IR oficial do Bruce | [BruceDevices/firmware](https://github.com/BruceDevices/firmware) (release oficial), AGPL-3.0 |
 | Principal banco IR da comunidade Flipper Zero (TVs, ACs, consoles etc.) | [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) |
 | IR extra da comunidade Bruce | [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
-| Banco IR **oficial** do time do Flipper Zero (mesclado dentro das categorias já existentes, em `<Categoria>/flipperdevices_IRDB/`) | [flipperdevices/IRDB](https://github.com/flipperdevices/IRDB) |
-| IR extra independente (pasta `_sasiplavnik_extra/`) | [sasiplavnik/Flipper-IRDB](https://github.com/sasiplavnik/Flipper-IRDB) |
-| Controle de vaporizador Arizer XQ2 (pasta `_magikh0e_extra/`) | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) |
-| 3 coleções extras atribuídas ao colaborador "sark" — controles universais, `IrBegone_@sark/` (bloqueio de sinal de TV por ambiente) e `irtobefree_@sark/` (eletrônicos diversos) | fonte original não identificada; nomes de pasta padronizados nesta curadoria (grafia `@sark` consistente) |
+| Banco IR **oficial** do time do Flipper Zero (mesclado dentro das categorias já existentes) | [flipperdevices/IRDB](https://github.com/flipperdevices/IRDB) |
+| IR extra independente (mesclado nas mesmas categorias) | [sasiplavnik/Flipper-IRDB](https://github.com/sasiplavnik/Flipper-IRDB) |
+| Controle de vaporizador Arizer XQ2 (`M/Miscellaneous/Arizer/`) | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) |
+| 3 coleções extras atribuídas ao colaborador "sark" — dentro de cada categoria, nas pastas `sark_universal_remotes/`, `sark_IrBegone/` (bloqueio de sinal de TV por ambiente) e `sark_irtobefree/` (eletrônicos diversos) | fonte original não identificada; nomes de pasta padronizados nesta curadoria |
 
 Categorias notáveis: `TVs`, `ACs`, `Consoles`, `LED_Lighting`,
 `Projectors`, `Cable_Boxes`, `Box_SetTopBoxes` (set-top boxes
 majoritariamente de marcas chinesas/asiáticas: Xiaomi, ZTE, XGIMI,
-EVPAD, etc., trazida pelo flipperdevices/IRDB), `Brand_sorted` (a mesma
-coleção organizada por marca em vez de tipo de dispositivo), entre ~50
+EVPAD, etc., trazida pelo flipperdevices/IRDB), `Brand_sorted` e `_Converted_`
+(controles organizados por marca, ver a nota abaixo), entre ~50
 outras.
 
 No merge do banco oficial pra dentro desta pasta, 39 conflitos reais
@@ -92,19 +92,18 @@ existia (rótulo de botão equivalente), 5 mantidos dos dois lados com
 sufixo `_alt` (dado genuinamente diferente), 1 deixado como está por não
 ser um arquivo `.ir` (`Projectors/Minolta/ReadMe.md`).
 
-Total: 16.987 arquivos únicos (após deduplicação — ver
+Total: 16.987 arquivos (após deduplicação — ver
 [Deduplicação](#deduplicação-aplicada)). Só os arquivos `.ir` do
 flipperdevices/IRDB foram trazidos — os `.json`/`.png` de metadado que
 acompanham cada dispositivo são específicos da UI do app oficial do
 Flipper e não são lidos pelo Bruce.
 
-> **Pendências de organização**: uma auditoria de profundidade de
-> navegação (categoria → marca → modelo) identificou desvios ainda não
-> corrigidos nesta pasta — aninhamento inconsistente do
-> `flipperdevices_IRDB/`, redundância do `Brand_sorted/`, e algumas
-> pastas soltas nomeadas por fonte em vez de por marca. Detalhes e plano
-> de correção na issue
-> [#14](https://github.com/lucafchala/t-embed-cc1101-suite/issues/14).
+> **Pastas por marca**: `B/Brand_sorted/` (1.874 arquivos) e
+> `#/_Converted_/` (8.710) ficam organizadas por marca, não por tipo de
+> aparelho. Nenhuma das duas repete o que já está nas categorias. O nome do
+> arquivo só traz marca e modelo, e adivinhar o tipo poria controle em pasta
+> errada: procure a marca nas categorias primeiro e depois aqui. A decisão
+> está na issue [#14](https://github.com/lucafchala/t-embed-cc1101-suite/issues/14).
 
 ## rf/
 
@@ -141,7 +140,7 @@ quase-duplicados resolvidos na issue
 [#13](https://github.com/lucafchala/t-embed-cc1101-suite/issues/13)
 (grafia com espaço vs. underscore no mesmo nome de pasta).
 
-Total: 15.889 arquivos únicos (após deduplicação — ver
+Total: 15.889 arquivos (após deduplicação — ver
 [Deduplicação](#deduplicação-aplicada)).
 
 > **⚠️ Aviso — `Jamming/` e `Car_Key_Jammer/`**: diferente do resto desta
@@ -200,20 +199,17 @@ PT-BR e EN).
 Tags NFC/RFID de múltiplas fontes, mescladas e deduplicadas por hash de
 conteúdo:
 
-| Subpasta | Conteúdo | Fonte |
-|---|---|---|
-| `AmiiboDB/` | Dump completo de Amiibo (`.bin`/`.nfc`) | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo) |
-| `Bruce-Scripts-Heaven_RFID/` | Tags RFID da comunidade | [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
-| `Tonies_NFC/` | 890 tags Toniebox (Paw Patrol, Pokémon, DC, National Geographic Kids, etc.), organizadas por idioma/coleção | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) |
-| `UberGuidoZ_Fun_Files/` | Tags NFC de brincadeira (RickRoll, links, easter eggs) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
-| `UberGuidoZ_Mifare_Classic_Dict/` | Dicionários de chaves para cartões Mifare Classic | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
-| `UberGuidoZ_Amiibo_Tools/` | Conversores/ferramentas Amiibo (complementar ao AmiiboDB, não duplicado) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
-| `UberGuidoZ_H10301_RFID_Bruteforce/` | Bruteforcer pro formato de cartão de acesso HID H10301 (Wiegand 26-bit) | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
-| `Skylanders_LEGO_Toys/` | 784 dumps NFC de figuras Skylanders + 2 scripts geradores de chave criptográfica por UID (Skylanders/Disney Infinity) | [sealldeveloper/FlipperSkylanders](https://github.com/sealldeveloper/FlipperSkylanders), [LNRC/Flipper-Infinity-Skylanders](https://github.com/LNRC/Flipper-Infinity-Skylanders) |
+| Subpasta | Arquivos | Conteúdo | Fontes |
+|---|---|---|---|
+| `Amiibo/` | 6.273 | Dump completo de Amiibo (`.bin`/`.nfc`) e conversores (`Amiibo_Flipper_Converter/`) | [AmiiboDB/Amiibo](https://github.com/AmiiboDB/Amiibo), [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper), [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
+| `Tonies/` | 972 | Tags Toniebox (Paw Patrol, Pokémon, DC, National Geographic Kids, etc.), organizadas por idioma/coleção | [nortakales/flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies), [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
+| `Skylanders_LEGO_Toys/` | 787 | 784 dumps NFC de figuras Skylanders + 2 scripts geradores de chave criptográfica por UID (Skylanders/Disney Infinity) | [sealldeveloper/FlipperSkylanders](https://github.com/sealldeveloper/FlipperSkylanders), [LNRC/Flipper-Infinity-Skylanders](https://github.com/LNRC/Flipper-Infinity-Skylanders) |
+| `Community_Misc/` | 122 | Tags da comunidade: brincadeiras (RickRoll, links), ligações, exemplos oficiais do Bruce | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper), [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven), [BruceDevices/firmware](https://github.com/BruceDevices/firmware) |
+| `Access_Control_and_Dictionaries/` | 5 | Dicionários de chaves para cartões Mifare Classic e a documentação do bruteforcer HID H10301 | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper), [sloth632/Bruce-Scripts-Heaven](https://github.com/sloth632/Bruce-Scripts-Heaven) |
 
 Total: 8.159 arquivos.
 
-> **Aviso — `UberGuidoZ_H10301_RFID_Bruteforce/`**: diferente do resto
+> **Aviso — bruteforcer HID H10301 (documentado em `Access_Control_and_Dictionaries/`)**: diferente do resto
 > desta pasta (dumps/replay de tags específicas), este é um bruteforcer
 > de **controle de acesso físico** (cartões HID H10301, Wiegand 26-bit) —
 > testa sistematicamente combinações de credencial contra uma leitora
@@ -279,21 +275,23 @@ template desta pasta, não só um em específico.
 
 ## interpreter_js_apps/
 
-Scripts/apps para o interpretador JavaScript embutido do Bruce:
+Scripts/apps para o interpretador JavaScript embutido do Bruce, em pastas
+por função (`Audio/`, `Crypto/`, `Games/`, `Infrared/`, `RF/`, `Tools/`,
+`Utilities/`, `WiFi/`) mais as duas coleções da comunidade:
 
 - Jogos: `Snake_Cardputer.js`, `Snake_Stick_CoreS3.js`, `dino_game.js`,
   `pingpong.js`, `space_shooter.js`, `highway_racer.js`, `tamagochi.js`
 - Utilitários: `calculator_t-embed.js`, `crypto-prices.js`, `dtmf.js`,
   `ir2keys.js`, `spectrum_t-embed.js`, `timer_background.js`
-- Brute-forcers: `ir_brute.js`, `rf_brute.js`, `wifi_brute.js`
+- Brute-forcers: `IR_Brute_Force.js`, `RF_Brute_Force.js`, `WiFi_Brute_Force.js`
 - `gifs/` + `gifs.js` — suporte a GIFs na interface
 - `BruceScripts_community/` — extras da comunidade ([badgib/BruceScripts](https://github.com/badgib/BruceScripts))
-- `js-apps-bruce/` — extras da comunidade ([michauMiau/js-apps-bruce](https://github.com/michauMiau/js-apps-bruce))
+- `Utilities/ha_dashboard.js` — painel do Home Assistant ([michauMiau/js-apps-bruce](https://github.com/michauMiau/js-apps-bruce))
 - `ProtoPirate.js` — decodificador multi-protocolo de chaveiro/controle de carro ([Senape3000/ProtoPirate-Bruce](https://github.com/Senape3000/ProtoPirate-Bruce))
 - `App_Store.js` — launcher/loja de apps dentro do próprio interpretador JS ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store))
-- `rename-catch.js` — utilitário de renomear/organizar arquivos ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store))
+- `rename-catch.js` — ferramenta de build que roda no computador; está em `tools/`, fora do cartão ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store))
 - `rf_433_replay.js` — replay de sinais Sub-GHz 433MHz ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store))
-- `ir_brute_force.js`, `rf_brute_nmrf.js` — implementações alternativas de bruteforce IR/Sub-GHz, mesma função de `ir_brute.js`/`rf_brute.js` (oficiais) mas código próprio ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store))
+- `ir_brute_force_Jiggyv3.js`, `rf_brute_nmrf.js` — implementações alternativas de bruteforce IR/Sub-GHz, mesma função de `IR_Brute_Force.js`/`RF_Brute_Force.js` (oficiais) mas código próprio ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store))
 - `browser_OnChainTemplars.js`, `cryptocurrencies_OnChainTemplars.js` — implementações alternativas de navegador web e cotação de criptomoedas, mesma função de `crypto-prices.js` já incluído (não há navegador oficial equivalente) ([OnChainTemplars/bruce-apps](https://github.com/OnChainTemplars/bruce-apps), GPL-3.0)
 - `rf_jammer.js` — ferramenta de jamming ativo de RF ([Jiggyv3/Bruce-App-Store](https://github.com/Jiggyv3/Bruce-App-Store)); adicionado diretamente pelo mantenedor do repositório, fora do processo de curadoria por hash acima
 - `BruceSafe.js` — jogo feito especificamente para o T-Embed ([ssstee/BruceSafe](https://github.com/ssstee/BruceSafe))
@@ -325,7 +323,7 @@ função → plataforma → prontidão → fonte (ex.:
 | `UberGuidoZ_BadUSB/` | Payloads adicionais (bombs, pranks, recon, exfiltração) não duplicados nas fontes acima | [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) |
 | `magikh0e_BadUSB/` | 2 payloads de "post-exploitation" (coleta de informações do sistema; criação de conta admin oculta + desativação de firewall) | [magikh0e/FlipperZero_Stuff](https://github.com/magikh0e/FlipperZero_Stuff) |
 
-Total: 3.201 arquivos únicos (após deduplicação e remoção de 3 arquivos
+Total: 3.201 arquivos (após deduplicação e remoção de 3 arquivos
 "prank" de ~15MB cada, que eram hexdumps de imagem sem função real).
 
 > **Compatibilidade com o interpretador BadUSB do Bruce**: nem todo
@@ -380,7 +378,7 @@ nomes que começam com número/símbolo) e duas categorias extras:
 - Fonte: [UberGuidoZ/Flipper](https://github.com/UberGuidoZ/Flipper) (pastas `Music_Player/RTTTL_DUMP`, `Original_Files`, `Arcade_Tones`, `Theme_Songs`, `flipnoise`)
 - Licença: GPL-3.0
 
-Total: 11.195 arquivos únicos (após deduplicação interna entre as
+Total: 11.195 arquivos (após deduplicação interna entre as
 subpastas de origem — 264 duplicatas removidas).
 
 ## pwnagotchi/
@@ -459,6 +457,12 @@ Dois forks idênticos do mesmo dataset (`techniixdotcom/Bruce-Scripts` e
 `0xN0WHERE/BRUCE-FILES`) foram descartados inteiramente por serem cópias
 exatas de `sloth632/Bruce-Scripts-Heaven`.
 
+Ainda há arquivos de conteúdo idêntico com nome ou pasta diferente (contados
+em 24/12/2026: 1.245 em `ir/`, 1.838 em `rf/`, 34 em `themes/`, 10 em `nfc/`
+e 1 em `badusb_extra_payloads/`). Ficam: o mesmo código serve a mais de uma
+marca ou modelo, e tirar um dos lados esconderia o controle de quem procura
+pelo outro.
+
 ## O que foi considerado e descartado
 
 Alguns itens de nicho pesquisados numa rodada de curadoria **não foram
@@ -479,8 +483,8 @@ aplicativos compilados especificamente para o firmware/hardware do
 | `Jalapenothedragon/evil-portal-html` | Mesmo conjunto de templates (por marca de roteador) que `Batcherss/evil-portal-html` já incluído, com 2 variantes a menos — reconferido por hash, zero arquivos novos |
 | `MuddledBox/FlipperZeroSub-GHz`, `ErikLentz/Flipper-Finds` | Reconferidos por hash a pedido: só metadado de repositório (LICENSE/README) e uma foto (.jpg) eram "novos" — nenhum arquivo de conteúdo real (`.sub`/`.ir`/`.nfc`) que já não estivesse aqui |
 
-`ir_brute_force.js`/`rf_brute_nmrf.js` (Jiggyv3) e `cryptocurrencies.js`/
-`browser.js` (OnChainTemplars) foram reconsiderados e **incluídos** — ver
+`ir_brute_force_Jiggyv3.js`/`rf_brute_nmrf.js` (Jiggyv3) e `cryptocurrencies_OnChainTemplars.js`/
+`browser_OnChainTemplars.js` (OnChainTemplars) foram reconsiderados e **incluídos** — ver
 [interpreter_js_apps/](#interpreter_js_apps) acima; são reimplementações
 próprias, não duplicatas de fato, e não têm problema de segurança.
 `magikh0e/FlipperZero_Stuff` também teve um arquivo `.ir` legítimo
